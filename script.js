@@ -105,9 +105,9 @@ function renderPackages() {
       price: "₹6,900",
       priceLabel: " onwards / person",
       duration: "2 Nights / 3 Days",
-      description: "An accessible shared Sundarbans experience for groups of 15–20 persons, ideal for families and casual nature travellers. Duration and arrangements are customised after discussion.",
+      description: "An accessible shared Sundarbans experience for families and casual nature travellers. Join a scheduled group departure; you do not need to arrange a full group yourself. Duration and arrangements are customised after discussion.",
       features: [
-        "Group size: 15–20 persons",
+        "Scheduled shared-group departure (group arrangements are coordinated; you need not bring 15–20 guests yourself)",
         "Shared safari boat with other guests",
         "Shared accommodation: 2–3 guests per room",
         "Breakfast, brunch, lunch, dinner and snacks",
@@ -144,7 +144,7 @@ function renderPackages() {
       duration: "Minimum 4 Nights / 5 Days",
       description: "A highly immersive customised expedition for dedicated wildlife photographers, nature enthusiasts and small private groups. Larger groups receive a lower per-person rate.",
       features: [
-        "₹26,900/person for 6 guests; ₹67,900/person for 2 guests",
+        "Group-size pricing: ₹67,900/person for 2 guests; ₹26,900/person for 6 guests",
         "Private boat and extended sunrise-to-sunset exploration",
         "Luxury eco-resort; houseboat stay on request",
         "Meals, forest permissions and Kolkata pickup/drop",
