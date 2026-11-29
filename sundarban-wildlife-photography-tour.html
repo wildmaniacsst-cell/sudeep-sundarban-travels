@@ -552,9 +552,9 @@ body {
 
 /* RESPONSIVE */
 
-@media (max-width: 900px) {
+.photo-nav-home{display:none}\n@media (max-width: 900px) {
 
-    .photo-nav a:not(.photo-nav-cta) {
+    .photo-nav .photo-nav-home{display:inline-flex!important;padding:9px 13px;border:1px solid #855a28;font-size:11px;letter-spacing:1px;text-transform:uppercase}\n    .photo-nav a:not(.photo-nav-cta):not(.photo-nav-home) {
         display: none;
     }
 
@@ -755,7 +755,7 @@ body {
         </a>
 
         <nav class="photo-nav">
-            <a href="index.html">Home</a>
+            <a class="photo-nav-home" href="index.html">Home</a>
             <a href="#photography">Photography</a>
             <a href="#preparation">Preparation</a>
             <a href="#faq">FAQ</a>
