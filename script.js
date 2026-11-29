@@ -23,6 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initializeDateValidation();
   initializeSmoothScrolling();
   initializeMobileConversionBar();
+  initializeConversionTracking();
   initializeFooterYear();
 });
 
@@ -607,4 +608,73 @@ function initializeMobileConversionBar() {
   };
   updateVisibility();
   window.addEventListener("scroll", updateVisibility, { passive: true });
+}
+
+ 
+// ============================================
+// STEP 6: GA4-READY CONVERSION EVENT TRACKING
+// Events are sent only when Google Analytics (gtag) is configured.
+// ============================================
+
+function trackConversionEvent(eventName, eventParams = {}) {
+  if (typeof window.gtag !== "function") return;
+  window.gtag("event", eventName, {
+    event_category: "conversion",
+    ...eventParams
+  });
+}
+
+function initializeConversionTracking() {
+  document.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    const button = event.target.closest("button");
+    const element = link || button;
+    if (!element) return;
+
+    const href = link ? (link.getAttribute("href") || "") : "";
+    const label = (element.textContent || "").trim().replace(/\s+/g, " ").slice(0, 100);
+
+    if (href.includes("wa.me") || href.includes("whatsapp")) {
+      trackConversionEvent("whatsapp_click", { link_text: label, link_url: href });
+    } else if (href.startsWith("tel:")) {
+      trackConversionEvent("phone_click", { link_url: href, link_text: label });
+    } else if (href.startsWith("mailto:")) {
+      trackConversionEvent("email_click", { link_url: href, link_text: label });
+    } else if (href === "#booking") {
+      trackConversionEvent("booking_cta_click", { link_text: label });
+    }
+
+    if (button && button.classList.contains("package-button")) {
+      trackConversionEvent("package_cta_click", {
+        package_name: button.dataset.packageName || label
+      });
+    }
+  });
+
+  const form = document.getElementById("inquiryForm");
+  if (form) {
+    let formStarted = false;
+    form.addEventListener("focusin", () => {
+      if (formStarted) return;
+      formStarted = true;
+      trackConversionEvent("booking_form_start");
+    });
+    form.addEventListener("submit", () => {
+      trackConversionEvent("booking_form_submit", {
+        package_name: form.querySelector('[name="package"]')?.value || ""
+      });
+    });
+  }
+
+  const packageSection = document.getElementById("packages");
+  if (packageSection && "IntersectionObserver" in window) {
+    let packageViewed = false;
+    const observer = new IntersectionObserver(entries => {
+      if (packageViewed || !entries.some(entry => entry.isIntersecting)) return;
+      packageViewed = true;
+      trackConversionEvent("packages_view");
+      observer.disconnect();
+    }, { threshold: 0.25 });
+    observer.observe(packageSection);
+  }
 }
