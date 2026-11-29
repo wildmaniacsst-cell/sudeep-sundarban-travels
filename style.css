@@ -4000,3 +4000,38 @@ footer .footer-main {
 .community-card h3{font-size:21px}
 .community-card p{font-size:14px}
 }
+
+
+/* ================= HERO CONVERSION CTA REFINEMENT ================= */
+.hero-buttons .hero-booking-cta {
+    min-width: 245px;
+    text-align: center;
+}
+
+.hero-buttons .hero-whatsapp-cta {
+    min-width: 215px;
+    text-align: center;
+}
+.hero-buttons .button:focus-visible {
+    outline: 3px solid #f7f4e9;
+    outline-offset: 4px;
+}
+@media (max-width: 600px) {
+    #home .hero-content {
+        padding-top: 72px;
+        padding-bottom: 92px;
+    }
+    #home .hero-buttons {
+        gap: 12px;
+        margin-top: 24px;
+    }
+    #home .hero-buttons .button {
+        width: 100%;
+        min-width: 0;
+        min-height: 54px;
+        padding: 14px 18px;
+    }
+    #home .hero-bottom-info {
+        margin-top: 28px;
+    }
+}
