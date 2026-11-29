@@ -4011,6 +4011,29 @@ footer .footer-main {
 .hero-buttons .hero-whatsapp-cta {
     min-width: 215px;
     text-align: center;
+    gap: 11px;
+    border-color: rgba(37, 211, 102, 0.75);
+    background: rgba(11, 31, 23, 0.28);
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.1px;
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+.hero-buttons .hero-whatsapp-cta:hover {
+    background: rgba(37, 211, 102, 0.13);
+    border-color: #25d366;
+    transform: translateY(-2px);
+}
+.hero-whatsapp-icon {
+    display: block;
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+    fill: #25d366;
+}
+.hero-buttons .hero-whatsapp-cta:focus-visible {
+    outline: 3px solid #25d366;
+    outline-offset: 4px;
 }
 .hero-buttons .button:focus-visible {
     outline: 3px solid #f7f4e9;
