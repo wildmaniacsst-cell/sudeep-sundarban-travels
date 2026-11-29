@@ -4060,3 +4060,14 @@ footer .footer-main {
   .floating-whatsapp{display:none!important}
 }
 @media(min-width:601px){.mobile-conversion-bar{display:none!important}}
+
+
+/* STEP 5: LOW-FRICTION ENQUIRY FORM */
+#booking .optional-trip-details{margin:8px 0 18px;border:1px solid rgba(197,165,114,.35);border-radius:3px;background:rgba(197,165,114,.05)}
+#booking .optional-trip-details summary{cursor:pointer;list-style:none;padding:14px 16px;color:#c5a572;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+#booking .optional-trip-details summary::-webkit-details-marker{display:none}
+#booking .optional-trip-details summary::after{content:'+';float:right;font-size:16px;line-height:12px}
+#booking .optional-trip-details[open] summary::after{content:'−'}
+#booking .optional-trip-details-content{padding:0 16px 14px}
+#booking .optional-trip-details-content .form-row{margin-top:8px}
+@media(max-width:600px){#booking .optional-trip-details summary{padding:16px 14px;min-height:48px}#booking .optional-trip-details-content{padding:0 12px 12px}}
