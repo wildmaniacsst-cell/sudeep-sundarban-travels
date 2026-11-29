@@ -4103,3 +4103,37 @@ footer .footer-main {
 .trust-action-tab:hover span,.trust-action-tab:focus-visible span{transform:translateX(3px);}
 @media(max-width:900px){.trust-links{grid-template-columns:1fr;gap:12px;}}
 @media(max-width:560px){.trust-links{margin-top:24px;gap:10px;}.trust-action-tab{min-height:64px;padding:16px 18px;font-size:13px;}}
+
+
+/* MOBILE VIEWPORT ALIGNMENT GUARD: keep homepage content inside the device viewport */
+@media (max-width: 600px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  #header .nav-container,
+  .container {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #home .hero-content {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding-left: 5%;
+    padding-right: 5%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  #home .hero-label,
+  #home h1,
+  #home .hero-description,
+  #home .hero-buttons,
+  #home .hero-bottom-info {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+}
