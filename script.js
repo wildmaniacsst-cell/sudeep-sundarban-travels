@@ -102,7 +102,7 @@ function renderPackages() {
     {
       name: "Basic Jungle Safari",
       tier: "SHARED SUNDARBAN EXPERIENCE",
-      price: "₹6,900",
+      price: "₹5,900",
       priceLabel: " onwards / person",
       duration: "2 Nights / 3 Days",
       description: "An accessible shared Sundarbans experience for families and casual nature travellers. Join a scheduled group departure; you do not need to arrange a full group yourself. Duration and arrangements are customised after discussion.",
