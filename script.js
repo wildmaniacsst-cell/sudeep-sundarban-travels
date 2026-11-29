@@ -22,6 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initializeInquiryForm();
   initializeDateValidation();
   initializeSmoothScrolling();
+  initializeMobileConversionBar();
   initializeFooterYear();
 });
 
@@ -595,3 +596,15 @@ console.log(
   "%cWildlife • Photography • River Expeditions • Conservation",
   "font-size:12px;color:#666;"
 );
+
+
+// MOBILE STICKY CONVERSION BAR: show after visitor scrolls beyond hero.
+function initializeMobileConversionBar() {
+  const bar = document.getElementById("mobileConversionBar");
+  if (!bar) return;
+  const updateVisibility = () => {
+    bar.classList.toggle("is-visible", window.scrollY > 320);
+  };
+  updateVisibility();
+  window.addEventListener("scroll", updateVisibility, { passive: true });
+}
