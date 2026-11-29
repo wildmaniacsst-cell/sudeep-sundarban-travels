@@ -1283,236 +1283,103 @@
           <form id="inquiryForm" class="inquiry-form">
 
             <div class="form-header">
-
               <span class="form-eyebrow">EXPEDITION ENQUIRY</span>
-
               <h3>Let's plan your adventure.</h3>
-              <p class="booking-form-intro">Share a few details so we can respond with relevant options. Required fields are marked *.</p>
-
+              <p class="booking-form-intro">Start with just three details. The rest is optional, because nobody should need to complete a census to ask about a holiday.</p>
             </div>
-
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="name">Full Name *</label>
-
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Your full name"
-                  required
-                  maxlength="100">
-
-              </div>
-
-
-              <div class="form-group">
-
-                <label for="phone">WhatsApp / Phone *</label>
-
-                <input
-                  type="tel"
-                  id="phone"
-                  name="phone"
-                  placeholder="+91..."
-                  required
-                  maxlength="30">
-
-              </div>
-
-            </div>
-
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="email">Email Address</label>
-
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="your@email.com">
-
-              </div>
-
-
-              <div class="form-group">
-
-                <label for="country">Country</label>
-
-                <input
-                  type="text"
-                  id="country"
-                  name="country"
-                  placeholder="Your country">
-
-              </div>
-
-            </div>
-
 
             <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required maxlength="100" autocomplete="name">
+            </div>
 
+            <div class="form-group">
+              <label for="phone">WhatsApp / Phone *</label>
+              <input type="tel" id="phone" name="phone" placeholder="Your WhatsApp number" required maxlength="30" autocomplete="tel">
+            </div>
+
+            <div class="form-group">
               <label for="package">Preferred Tour Package *</label>
-
               <select id="package" name="package" required>
-
                 <option value="">Select an expedition</option>
-
-                <option value="Basic Jungle Safari">
-                  Basic Jungle Safari
-                </option>
-
-                <option value="Advanced Wildlife Expedition">
-                  Advanced Wildlife Expedition
-                </option>
-
-                <option value="Ultimate Adventure">
-                  Ultimate Adventure
-                </option>
-
-                <option value="Wildlife Photography Expedition">
-                  Wildlife Photography Expedition
-                </option>
-
-                <option value="Birdwatching Expedition">
-                  Birdwatching Expedition
-                </option>
-
-                <option value="Private Custom Expedition">
-                  Private Custom Expedition
-                </option>
-
-                <option value="Other / Custom Tour">
-                  Other / Custom Tour
-                </option>
-
+                <option value="Basic Jungle Safari">Basic Jungle Safari</option>
+                <option value="Advanced Wildlife Expedition">Advanced Wildlife Expedition</option>
+                <option value="Ultimate Adventure">Ultimate Adventure</option>
+                <option value="Wildlife Photography Expedition">Wildlife Photography Expedition</option>
+                <option value="Birdwatching Expedition">Birdwatching Expedition</option>
+                <option value="Private Custom Expedition">Private Custom Expedition</option>
+                <option value="Other / Custom Tour">Other / Custom Tour</option>
               </select>
-
             </div>
 
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="arrivalDate">Arrival Date</label>
-
-                <input
-                  type="date"
-                  id="arrivalDate"
-                  name="arrivalDate">
-
+            <details class="optional-trip-details">
+              <summary>+ Add trip details (optional)</summary>
+              <div class="optional-trip-details-content">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email">
+                  </div>
+                  <div class="form-group">
+                    <label for="country">Country</label>
+                    <input type="text" id="country" name="country" placeholder="Your country" autocomplete="country-name">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="arrivalDate">Arrival Date</label>
+                    <input type="date" id="arrivalDate" name="arrivalDate">
+                  </div>
+                  <div class="form-group">
+                    <label for="departureDate">Departure Date</label>
+                    <input type="date" id="departureDate" name="departureDate">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="guests">Number of Guests</label>
+                    <select id="guests" name="guests">
+                      <option value="">Select guests</option>
+                      <option value="1">1 Guest</option>
+                      <option value="2">2 Guests</option>
+                      <option value="3">3 Guests</option>
+                      <option value="4">4 Guests</option>
+                      <option value="5-8">5–8 Guests</option>
+                      <option value="9+">9+ Guests</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="budget">Approximate Budget</label>
+                    <select id="budget" name="budget">
+                      <option value="">Select budget</option>
+                      <option value="Under ₹10,000">Under ₹10,000</option>
+                      <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
+                      <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
+                      <option value="₹50,000+">₹50,000+</option>
+                      <option value="Flexible">Flexible</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="message">Tell us about your trip</label>
+                  <textarea id="message" name="message" rows="4" placeholder="Wildlife interests, photography requirements, special requests..." maxlength="3000"></textarea>
+                </div>
               </div>
-
-
-              <div class="form-group">
-
-                <label for="departureDate">Departure Date</label>
-
-                <input
-                  type="date"
-                  id="departureDate"
-                  name="departureDate">
-
-              </div>
-
-            </div>
-
-
-            <div class="form-row">
-
-              <div class="form-group">
-
-                <label for="guests">Number of Guests</label>
-
-                <select id="guests" name="guests">
-
-                  <option value="">Select guests</option>
-                  <option value="1">1 Guest</option>
-                  <option value="2">2 Guests</option>
-                  <option value="3">3 Guests</option>
-                  <option value="4">4 Guests</option>
-                  <option value="5-8">5–8 Guests</option>
-                  <option value="9+">9+ Guests</option>
-
-                </select>
-
-              </div>
-
-
-              <div class="form-group">
-
-                <label for="budget">Approximate Budget</label>
-
-                <select id="budget" name="budget">
-
-                  <option value="">Select budget</option>
-                  <option value="Under ₹10,000">Under ₹10,000</option>
-                  <option value="₹10,000 – ₹25,000">₹10,000 – ₹25,000</option>
-                  <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
-                  <option value="₹50,000+">₹50,000+</option>
-                  <option value="Flexible">Flexible</option>
-
-                </select>
-
-              </div>
-
-            </div>
-
-
-            <div class="form-group">
-
-              <label for="message">Tell us about your trip</label>
-
-              <textarea
-                id="message"
-                name="message"
-                rows="4"
-                placeholder="Wildlife interests, photography requirements, special requests..."
-                maxlength="3000"></textarea>
-
-            </div>
-
+            </details>
 
             <!-- HONEYPOT SPAM FIELD -->
-
             <div class="honeypot-field" aria-hidden="true">
-
               <label for="website">Leave this field empty</label>
-
-              <input
-                type="text"
-                id="website"
-                name="website"
-                tabindex="-1"
-                autocomplete="off">
-
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
             </div>
 
-
             <button type="submit" class="form-submit-button" id="submitButton">
-
               <span id="submitButtonText">Send Expedition Enquiry</span>
-
               <span>↗</span>
-
             </button>
 
-
-            <p class="form-privacy-note">
-              Your information will only be used to respond to your
-              travel enquiry.
-            </p>
-
-
+            <p class="form-privacy-note">Your information will only be used to respond to your travel enquiry.</p>
             <div class="form-status" id="formStatus" aria-live="polite"></div>
-
           </form>
 
         </div>
