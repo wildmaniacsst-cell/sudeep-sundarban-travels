@@ -4094,3 +4094,12 @@ footer .footer-main {
 #booking .optional-trip-details-content{padding:0 16px 14px}
 #booking .optional-trip-details-content .form-row{margin-top:8px}
 @media(max-width:600px){#booking .optional-trip-details summary{padding:16px 14px;min-height:48px}#booking .optional-trip-details-content{padding:0 12px 12px}}
+
+/* Trust-section CTA tabs: high-contrast, easy to spot */
+.trust-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;}
+.trust-action-tab{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px;padding:18px 20px;background:#12382b;border:1px solid #c9a45e;border-radius:7px;color:#f4e6c5;text-decoration:none;font-size:13px;font-weight:700;line-height:1.5;letter-spacing:.02em;box-shadow:0 5px 16px rgba(12,30,22,.08);transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease;}
+.trust-action-tab span{flex:0 0 auto;color:#e1b966;font-size:18px;transition:transform .18s ease;}
+.trust-action-tab:hover,.trust-action-tab:focus-visible{background:#1b4a38;border-color:#e1b966;transform:translateY(-2px);box-shadow:0 8px 20px rgba(12,30,22,.16);outline:2px solid rgba(201,164,94,.28);outline-offset:2px;}
+.trust-action-tab:hover span,.trust-action-tab:focus-visible span{transform:translateX(3px);}
+@media(max-width:900px){.trust-links{grid-template-columns:1fr;gap:12px;}}
+@media(max-width:560px){.trust-links{margin-top:24px;gap:10px;}.trust-action-tab{min-height:64px;padding:16px 18px;font-size:13px;}}
