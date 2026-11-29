@@ -598,13 +598,13 @@
 
         /* RESPONSIVE */
 
-        @media (max-width: 900px) {
+        .exp-header-home{display:none}\n        @media (max-width: 900px) {
 
             .exp-header-nav {
                 gap: 15px;
             }
 
-            .exp-header-nav a:not(.exp-header-cta) {
+            .exp-header-nav .exp-header-home {display:inline-flex!important; padding:9px 13px; border:1px solid #b4925f; border-radius:2px; font-size:12px; letter-spacing:1px; text-transform:uppercase;}\n            .exp-header-nav a:not(.exp-header-cta):not(.exp-header-home) {
                 display: none;
             }
 
@@ -819,7 +819,7 @@
             </a>
 
             <nav class="exp-header-nav">
-                <a href="index.html">Home</a>
+                <a class="exp-header-home" href="index.html">Home</a>
                 <a href="#wildlife">Wildlife</a>
                 <a href="#experience">The Expedition</a>
                 <a href="#faq">FAQ</a>
