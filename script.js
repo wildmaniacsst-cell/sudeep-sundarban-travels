@@ -172,7 +172,8 @@ function renderPackages() {
         <ul class="package-features">
           ${pkg.features.map(feature => `<li><span class="feature-check">✓</span>${feature}</li>`).join("")}
         </ul>
-        <button type="button" class="package-button" data-package-name="${pkg.name}">Enquire Now</button>
+        <button type="button" class="package-button" data-package-name="${pkg.name}">Check Availability</button>
+        <a class="package-whatsapp-link" href="https://wa.me/${SST_CONFIG.whatsapp}?text=${encodeURIComponent(`Hello Sudeep Sundarban Travels, I am interested in the ${pkg.name} package. Please share availability, dates and booking details.`)}" target="_blank" rel="noopener noreferrer">WhatsApp about this package ↗</a>
       </div>
     </article>
   `).join("");
