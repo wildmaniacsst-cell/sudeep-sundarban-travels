@@ -634,12 +634,13 @@ function initializeConversionTracking() {
     const href = link ? (link.getAttribute("href") || "") : "";
     const label = (element.textContent || "").trim().replace(/\s+/g, " ").slice(0, 100);
 
+    // Never send destination URLs to Analytics: WhatsApp links may contain inquiry PII.
     if (href.includes("wa.me") || href.includes("whatsapp")) {
-      trackConversionEvent("whatsapp_click", { link_text: label, link_url: href });
+      trackConversionEvent("whatsapp_click", { link_text: label });
     } else if (href.startsWith("tel:")) {
-      trackConversionEvent("phone_click", { link_url: href, link_text: label });
+      trackConversionEvent("phone_click", { link_text: label });
     } else if (href.startsWith("mailto:")) {
-      trackConversionEvent("email_click", { link_url: href, link_text: label });
+      trackConversionEvent("email_click", { link_text: label });
     } else if (href === "#booking") {
       trackConversionEvent("booking_cta_click", { link_text: label });
     }
